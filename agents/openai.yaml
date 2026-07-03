@@ -1,0 +1,6 @@
+interface:
+  display_name: "Server Prep"
+  short_description: "Prepare Ubuntu/Debian servers over SSH with the standard stack"
+  default_prompt: "Use $server-prep to prepare this Ubuntu/Debian server with the standard stack, auto-detecting whether China mirrors should be used."
+policy:
+  allow_implicit_invocation: true
